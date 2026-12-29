@@ -33,6 +33,7 @@ npm run serve
 ## 常用命令
 
 ```bash
+npm test         # 使用 Node.js 22+ 离线测试 RSS / Atom 解析、评分、分类和去重
 npm run update   # 抓取 RSS 并生成 data/news.json
 npm run serve    # 本地预览静态站点
 npm run build    # 当前等同于 npm run update
