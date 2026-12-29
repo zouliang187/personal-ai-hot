@@ -4,8 +4,7 @@ import { XMLParser } from "fast-xml-parser";
 const parser = new XMLParser({
   ignoreAttributes: false,
   attributeNamePrefix: "",
-  textNodeName: "text",
-  cdataPropName: "text"
+  textNodeName: "text"
 });
 
 const sources = JSON.parse(await readFile("sources.json", "utf8"));
